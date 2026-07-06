@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Reply Language Guard",
+  "description": "Locally folds posts and replies written in languages you have not allowed.",
+  "version": "0.2.1",
+  "permissions": ["storage"],
+  "host_permissions": ["https://x.com/*", "https://twitter.com/*"],
+  "action": {
+    "default_title": "Reply Language Guard",
+    "default_popup": "index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["icons/shield-check.svg"],
+      "matches": ["https://x.com/*", "https://twitter.com/*"]
+    }
+  ]
+}

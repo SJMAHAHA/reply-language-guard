@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.npm-cache/
+.DS_Store
+
+# Local build and QA artifacts
+*.zip
+AGENTS.md
+design-qa.md
+design-comparison*.png
+popup-preview*.png
+reference-popup.png
